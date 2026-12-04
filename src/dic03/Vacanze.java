@@ -10,11 +10,13 @@ public class Vacanze {
 	
 	public void mostraGiorniVacanze(){
 		
-		if(anniDiServizio <=1){
+	if (anniDiServizio < 0) {
+		        System.out.println("Errore: anni non validi");
+		}else if(anniDiServizio <=1){
 			System.out.println("Hai " + giorniVacanze[0] + " giorni di ferie");
-			} else if(anniDiServizio>=1 && anniDiServizio <=3){
+			} else if(anniDiServizio <=3){
 				System.out.println("Hai " + giorniVacanze[1] + " giorni di ferie");
-				}else if(anniDiServizio>=4 && anniDiServizio<=5){
+				}else if(anniDiServizio<=5){
 					System.out.println("Hai " + giorniVacanze[2] + " giorni di ferie");
 					}else{
 						System.out.println("Hai " + giorniVacanze[3] + " giorni di ferie");
